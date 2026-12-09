@@ -12,7 +12,8 @@
     {n:9,title:'Implicit differentiation, inverse trig and logarithms'},
     {n:10,title:'Linear approximation, differentials and hyperbolic functions'},
     {n:11,title:'Chapter 3 review: all the derivative rules in one place'},
-    {n:13,title:'Curve sketching from A to Z'}
+    {n:13,title:'Curve sketching from A to Z'},
+    {n:14,title:'Areas, distances, and the definite integral'}
   ];
   const m=location.pathname.match(/week(\d+)\/?(index\.html)?$/);
   const cur=m?+m[1]:null, i=WEEKS.findIndex(w=>w.n===cur);
